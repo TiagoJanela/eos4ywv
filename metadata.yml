@@ -40,13 +40,13 @@ License: Non-commercial
 Contributor: Marina18
 Incorporation Date: '2025-10-13'
 Last Packaging Date: '2026-08-31'
-Release: v2.0.2
+Release: v1.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos4ywv.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos4ywv
 Docker Architecture:
   - AMD64
   - ARM64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos4ywv_v2.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos4ywv_v1.sif
 Model Size: 4.0
 Environment Size: 890.0
 Image Size: 891.14
